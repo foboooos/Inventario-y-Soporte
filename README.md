@@ -10,22 +10,6 @@ Aplicación web para gestionar solicitudes de soporte, activos tecnológicos y c
 | Técnico | Atiende la bandeja, cambia estados, registra causa y solución en la bitácora, consulta inventario y administra dispositivos. |
 | Administrador | Tiene acceso a la bandeja e inventario, además de usuarios, ubicaciones, asignaturas, niveles y software educativo. |
 
-## Capturas de la aplicación
-
-Capturas del despliegue local con cuentas y tickets ficticios.
-
-### Docente: crear y consultar tickets
-
-![Vista de soporte para docente](docs/screenshots/vista-docente.png)
-
-### Técnico: bandeja de entrada
-
-![Vista de bandeja para técnico](docs/screenshots/vista-tecnico.png)
-
-### Administrador: configuración
-
-![Vista de configuración para administrador](docs/screenshots/vista-administrador.png)
-
 ## Arquitectura
 
 - **Frontend:** React 19, TypeScript y Vite. Componentes por página, servicios HTTP por dominio, tipos compartidos y estilos en `frontend/src/`.
