@@ -387,6 +387,15 @@
   margin: 0;
 }
 
+.ticket-history-card:has(.ticket-history-state) {
+  flex: 0 0 auto;
+}
+
+.ticket-history-card:has(.ticket-history-state) .ticket-history-state {
+  min-height: 0;
+  align-content: start;
+}
+
 .ticket-resolution-modal {
   padding: 0;
   border: 1px solid var(--border-subtle);
@@ -502,7 +511,7 @@
   min-height: 40px;
   padding: 8px 12px;
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   background: #fff;
   color: var(--minimal-text);
   font-size: 13px;
@@ -714,6 +723,14 @@
 .configuration-content.is-users .config-users-table-scroll {
   flex: 1 1 auto;
   min-height: 0;
+}
+
+.configuration-content:has(.subjects-state),
+.configuration-content.is-users:has(.subjects-state),
+.configuration-content.is-locations:has(.subjects-state) {
+  align-items: start;
+  align-content: start;
+  grid-template-rows: auto;
 }
 
 @media (max-width: 700px) {
@@ -1191,7 +1208,7 @@
   height: var(--control-height);
   padding: 0 14px;
   border: 1px solid var(--minimal-danger);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   background: var(--minimal-danger);
   color: #fff;
   font-size: 14px;
@@ -1408,7 +1425,7 @@
 .ticket-toast-clickable {
   display: inline-flex;
   max-width: calc(100vw - 24px);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   cursor: pointer;
 }
 
@@ -1581,6 +1598,12 @@
 .subjects-grid.software-grid .subjects-card {
   padding-left: 16px;
   padding-right: 16px;
+}
+
+.subjects-grid:has(.subjects-state) {
+  align-items: start;
+  align-content: start;
+  grid-template-rows: auto;
 }
 
 .subjects-create-card {
@@ -1825,7 +1848,7 @@
   gap: 4px;
   height: 26px;
   padding: 0 10px;
-  border-radius: var(--radius-pill);
+  border-radius: var(--radius-sm);
   font-size: 12px;
   font-weight: 700;
   line-height: 1;

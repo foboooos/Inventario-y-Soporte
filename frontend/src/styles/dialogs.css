@@ -237,7 +237,7 @@ body.modal-open .support-shell {
   box-sizing: border-box;
   overflow: hidden;
   border: 1px solid var(--minimal-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   background: #fff;
 }
 

@@ -113,8 +113,11 @@
 .inventory-summary {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 10px;
   margin-bottom: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: #fff;
 }
 
 .inventory-summary-card {
@@ -125,9 +128,10 @@
   gap: 2px;
   box-sizing: border-box;
   padding: 8px 12px;
-  border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  background: #fff;
+}
+
+.inventory-summary-card + .inventory-summary-card {
+  border-left: 1px solid var(--border-subtle);
 }
 
 .summary-label {
@@ -139,34 +143,6 @@
   line-height: 1.35;
   text-overflow: ellipsis;
   white-space: nowrap;
-}
-
-.summary-label::before {
-  display: inline-block;
-  width: 10px;
-  height: 10px;
-  margin-right: 6px;
-  box-sizing: border-box;
-  border-radius: var(--radius-circle);
-  border: 2px solid var(--minimal-primary);
-  background: var(--minimal-primary);
-  vertical-align: middle;
-  content: '';
-}
-
-.inventory-summary-card[data-status='activo'] .summary-label::before {
-  border-color: var(--minimal-success);
-  background: var(--tint-success);
-}
-
-.inventory-summary-card[data-status='inactivo'] .summary-label::before {
-  border-color: var(--ink-warning);
-  background: var(--tint-warning);
-}
-
-.inventory-summary-card[data-status='baja-tecnica'] .summary-label::before {
-  border-color: var(--ink-danger);
-  background: var(--tint-danger);
 }
 
 .summary-value {
@@ -559,6 +535,16 @@ tbody tr:hover {
   margin: 0;
 }
 
+.table-card:has(.empty-state-block) {
+  flex: 0 0 auto;
+}
+
+.table-card:has(.empty-state-block) .empty-state-block {
+  flex: 0 0 auto;
+  align-content: start;
+  padding: 40px 20px 48px;
+}
+
 .inbox-content {
   padding: 24px 0;
 }
@@ -881,7 +867,7 @@ tbody tr:hover {
   margin: 0;
   padding: 0 12px;
   border: 1px solid var(--minimal-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   color: var(--minimal-text);
   background: transparent;
   font: inherit;

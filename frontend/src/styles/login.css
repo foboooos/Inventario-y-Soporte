@@ -76,7 +76,7 @@
   width: 100%;
   padding: 8px 12px;
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   background: #fff;
   line-height: inherit;
 }
@@ -154,7 +154,7 @@
   height: var(--field-height);
   padding: 0 8px 0 12px;
   border: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   background: #fff;
 }
 

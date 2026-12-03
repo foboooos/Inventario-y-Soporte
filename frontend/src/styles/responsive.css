@@ -74,6 +74,26 @@
     min-height: 0;
   }
 
+  .inventory-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .inventory-summary-card + .inventory-summary-card {
+    border-left: 0;
+  }
+
+  .inventory-summary-card:nth-child(even) {
+    border-left: 1px solid var(--border-subtle);
+  }
+
+  .inventory-summary-card:nth-child(n + 3) {
+    border-top: 1px solid var(--border-subtle);
+  }
+
+  .table-card:has(.empty-state-block) .empty-state-block {
+    padding: 32px 16px 36px;
+  }
+
   .dashboard-layout[data-route='inventory'] .table-scroll {
     overflow-x: auto;
     overflow-y: hidden;
@@ -149,14 +169,14 @@
     align-items: center;
   }
 
+  .sidebar-brand {
+    margin-bottom: 16px;
+  }
+
   .sidebar-header-action {
     display: inline-grid;
     margin-left: auto;
-    border-radius: var(--radius-circle);
-  }
-
-  .sidebar-toggle {
-    display: none;
+    border-radius: var(--radius-sm);
   }
 
   .dashboard-main {
@@ -184,7 +204,7 @@
     top: var(--mobile-bar-height);
     left: 0;
     z-index: 60;
-    width: min(240px, 74vw);
+    width: min(208px, 68vw);
     height: calc(100svh - var(--mobile-bar-height));
     box-sizing: border-box;
     display: block;
@@ -232,7 +252,7 @@
     display: inline-grid;
     align-self: flex-start;
     margin: 0;
-    border-radius: var(--radius-circle);
+    border-radius: var(--radius-sm);
   }
 
   .dashboard-layout.is-mobile-open .sidebar-menu-toggle-icon {

@@ -475,19 +475,19 @@ export function InventoryPage({ user, accessToken, onSessionExpired }: Inventory
     </div>
   )}
   <section className="inventory-summary" aria-label="Resumen del inventario" ref={summaryRef}>
-    <article className="inventory-summary-card" data-status="total">
+    <article className="inventory-summary-card">
       <span className="summary-label">Total</span>
       <strong className="summary-value">{summary.total}</strong>
     </article>
-    <article className="inventory-summary-card" data-status="activo">
+    <article className="inventory-summary-card">
       <span className="summary-label">Activos</span>
       <strong className="summary-value">{summary.activo}</strong>
     </article>
-    <article className="inventory-summary-card" data-status="inactivo">
+    <article className="inventory-summary-card">
       <span className="summary-label">Inactivos</span>
       <strong className="summary-value">{summary.inactivo}</strong>
     </article>
-    <article className="inventory-summary-card" data-status="baja-tecnica">
+    <article className="inventory-summary-card">
       <span className="summary-label">Baja técnica</span>
       <strong className="summary-value">{summary.baja_tecnica}</strong>
     </article>

@@ -40,7 +40,7 @@ select {
   height: var(--field-height);
   padding: 8px 12px;
   border: 1px solid var(--minimal-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   outline: none;
   background: #fff;
   color: var(--minimal-text);
@@ -68,7 +68,7 @@ textarea {
   box-sizing: border-box;
   padding: 12px;
   border: 1px solid var(--minimal-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   outline: none;
   resize: none;
   color: var(--minimal-text);
@@ -115,7 +115,7 @@ button:disabled {
   box-sizing: border-box;
   height: var(--control-height);
   border: 1px solid rgba(12, 12, 9, 0.08);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   color: var(--minimal-primary);
   background: #fff;
   box-shadow: var(--shadow-raised);
@@ -162,7 +162,7 @@ button:disabled {
   box-sizing: border-box;
   height: var(--control-height);
   border: 1px solid rgba(12, 12, 9, 0.08);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   color: var(--minimal-muted);
   background: #fff;
   font-size: 14px;
@@ -268,7 +268,7 @@ button:disabled {
   margin: 0;
   padding: 8px 12px;
   border: 1px solid var(--minimal-border);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-sm);
   color: var(--minimal-text);
   background: #fff;
   font: inherit;

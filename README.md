@@ -205,13 +205,16 @@ curl http://localhost/
 
 `migrate` y `bootstrap-admin` deben terminar con código 0; `backend` y `frontend` deben estar healthy; `/health` responde `ok` (Nginx lo proxya a `backend:3000/health`).
 
-**6. Carga opcional de datos.**
+### Después de levantar en producción
+
+Las migraciones y el administrador base ya se crearon durante el arranque. Para cargar datos adicionales:
 
 ```powershell
 docker compose -f compose.prod.yml exec backend node dist/database/run-seed-domain.js catalogos
+docker compose -f compose.prod.yml exec backend node dist/database/run-seed-domain.js dispositivos
 ```
 
-Sustituye `catalogos` por `dispositivos` para cargar el inventario de ejemplo. Detalles en "Carga de datos por dominio (CLI)".
+`catalogos` crea ubicaciones, niveles, asignaturas y software; `dispositivos` agrega las 37 PCs de ejemplo. Ninguno crea usuarios. El seed completo no se ejecuta en producción.
 
 La publicación incluye HTTP en el puerto 80. Termina TLS en un proxy/balanceador confiable antes de exponer el sitio; configura también dominio, certificados, respaldos cifrados fuera del host, alertas y un simulacro periódico de restauración.
 

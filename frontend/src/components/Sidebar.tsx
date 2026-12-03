@@ -59,6 +59,14 @@ export function Sidebar({ user, activeRoute, onNavigate, onLogout, mobileOpen, o
     <aside className="sidebar">
       <div className="sidebar-panel">
         <div className="sidebar-panel-inner">
+          <div className="sidebar-brand">
+            <img className="sidebar-brand-mark" src="/logo-colegio.svg" alt="" aria-hidden="true" />
+            <span className="sidebar-brand-text">
+              <strong className="sidebar-brand-name">Inventario y Soporte</strong>
+              <span className="sidebar-brand-scope">Gestión escolar</span>
+            </span>
+          </div>
+
           <nav className="sidebar-nav" id="main-navigation" aria-label="Navegación principal">
             {visibleRoutes.map((route) => (
               <a
@@ -76,6 +84,15 @@ export function Sidebar({ user, activeRoute, onNavigate, onLogout, mobileOpen, o
             ))}
           </nav>
 
+          <button className="sidebar-logout" type="button" onClick={onLogout}>
+            <svg className="sidebar-logout-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+              <path d="m16 17 5-5-5-5" />
+              <path d="M21 12H9" />
+            </svg>
+            <span className="sidebar-logout-label">Cerrar sesión</span>
+          </button>
+
           <div className="sidebar-account">
             <div className="sidebar-user">
               <span className="sidebar-user-avatar" aria-hidden="true">
@@ -86,14 +103,6 @@ export function Sidebar({ user, activeRoute, onNavigate, onLogout, mobileOpen, o
                 <span className="sidebar-user-role">{roleLabel}</span>
               </span>
             </div>
-            <button className="sidebar-logout" type="button" onClick={onLogout}>
-              <svg className="sidebar-logout-icon" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M9 4H6.5A2.5 2.5 0 0 0 4 6.5v11A2.5 2.5 0 0 0 6.5 20H9" />
-                <path d="m16 8 4 4-4 4" />
-                <path d="M20 12H9" />
-              </svg>
-              <span className="sidebar-logout-label">Cerrar sesión</span>
-            </button>
           </div>
         </div>
       </div>
